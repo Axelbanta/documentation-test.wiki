@@ -8,3 +8,4 @@ Voiding an envelope cancels all outstanding signing activities. You can void any
 |Add|+| |
 |Remove|-| |
 
+![Error message](https://github.com/Axelbanta/documentation-test/blob/main/Error.png)
