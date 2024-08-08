@@ -21,7 +21,9 @@ Go to [Telegram Web](https://web.telegram.org/a/).
 ![Telegram Web log in page](https://github.com/Axelbanta/documentation-test/blob/main/Log%20in%20page_2024-08-08.png)
 
 # Enter the code
-Telegram has sent you a 5-digit verification code. You may find it in your Telegram app or a text message.
+Telegram has sent you a 5-digit verification code. You may find it in the following places:
+- Your Telegram app.
+- A text message.
 
 Enter the code in the provided field.
 
