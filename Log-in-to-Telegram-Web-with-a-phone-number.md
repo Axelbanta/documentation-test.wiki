@@ -25,7 +25,7 @@ Telegram has sent you a 5-digit verification code. You may find it in Telegram A
 
 Enter the code in the provided field.
 
-![Enter the verification code](https://github.com/Axelbanta/documentation-test/blob/4777f2d4fe6f897a89f9bad3ab2a23fffb345a0c/Enter%20the%20code_2024-08-08.png)
+![Enter the verification code](https://github.com/Axelbanta/documentation-test/blob/8c36a5fea1409bd589ce8ff0f178de736f30225a/Enter%20the%20code_2024-08-08.png)
 
 # Enter your password
 *Optional*
@@ -34,7 +34,7 @@ If you have Two-Step Verification enable, Telegram Web offer asks you for the pa
 
 Enter your password in the provided field and click **Next**.
 
-![Enter your password](https://github.com/Axelbanta/documentation-test/blob/4777f2d4fe6f897a89f9bad3ab2a23fffb345a0c/Enter%20the%20password_2024-08-08.png)
+![Enter your password](https://github.com/Axelbanta/documentation-test/blob/8c36a5fea1409bd589ce8ff0f178de736f30225a/Enter%20the%20password_2024-08-08.png)
 
 > Enabling Two-Step Verification is recommended for better security of your account.
 
