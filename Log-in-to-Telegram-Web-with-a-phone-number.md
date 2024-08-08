@@ -18,7 +18,7 @@ Go to [Telegram Web](https://web.telegram.org/a/).
 2. Enter your phone number.
 3. Click **Next**.
 
-![Telegram Web log in page](https://github.com/Axelbanta/documentation-test/blob/4777f2d4fe6f897a89f9bad3ab2a23fffb345a0c/Log%20in%20page_2024-08-08.png)
+![Telegram Web log in page](https://github.com/Axelbanta/documentation-test/blob/8c36a5fea1409bd589ce8ff0f178de736f30225a/Log%20in%20page_2024-08-08.png)
 
 # Enter the code
 Telegram has sent you a 5-digit verification code. You may find it in Telegram App or an SMS.
