@@ -1,4 +1,3 @@
-# Log in to Telegram Web using your phone number
 ###### This page will walk you through logging in to Telegram Web so that you can chat in your web-browser.
 
 
