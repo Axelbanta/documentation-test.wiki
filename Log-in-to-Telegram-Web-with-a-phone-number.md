@@ -40,11 +40,11 @@ Enter your password in the provided field and click **Next**.
 
 > Enabling Two-Step Verification is recommended for better security of your account.
 
-Now you can chat using Telegram Web.
+You can now chat using Telegram Web.
 
 ---
 
 #### History of changes
-| Date | Action|
-|:---|:---|
-| August 8, 2024 | Created |
+| Date | Action| Author |
+|:---|:---|:---|
+| August 8, 2024 | Created | Oleksandra Pokhvalna |
