@@ -1,6 +1,6 @@
 `This isn't a real user guide. This page is designed for the Markdown demonstration purposes only.`
 
-###### This page will walk you through logging in to Telegram Web so that you can chat in your web-browser.
+###### This page will walk you through logging in to Telegram Web so that you can chat in your web browser.
 
 ### Table of Contents
 1. [Open Telegram Web](#Open-Telegram-Web)
