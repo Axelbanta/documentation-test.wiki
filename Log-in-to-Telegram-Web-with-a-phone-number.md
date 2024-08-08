@@ -18,8 +18,9 @@ Enter the code in the provided field.
 ## Enter you password
 *Optional*
 
-If you have Two-Step verification enable, Telegram Web offer asks you for the password.
+If you have Two-Step Verification enable, Telegram Web offer asks you for the password.
 Enter your password in the provided field and click **Next**.
+> Enabling Two-Step Verification is recommended for better security of your account.
 
 ---
 
