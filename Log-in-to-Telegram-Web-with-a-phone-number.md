@@ -18,14 +18,14 @@ Go to [Telegram Web](https://web.telegram.org/a/).
 2. Enter your phone number.
 3. Click **Next**.
 
-![Telegram Web log in page](https://github.com/Axelbanta/documentation-test/blob/8c36a5fea1409bd589ce8ff0f178de736f30225a/Log%20in%20page_2024-08-08.png)
+![Telegram Web log in page](https://github.com/Axelbanta/documentation-test/blob/main/Log%20in%20page_2024-08-08.png)
 
 # Enter the code
 Telegram has sent you a 5-digit verification code. You may find it in Telegram App or an SMS.
 
 Enter the code in the provided field.
 
-![Enter the verification code](https://github.com/Axelbanta/documentation-test/blob/8c36a5fea1409bd589ce8ff0f178de736f30225a/Enter%20the%20code_2024-08-08.png)
+![Enter the verification code](https://github.com/Axelbanta/documentation-test/blob/main/Enter%20the%20code_2024-08-08.png)
 
 # Enter your password
 *Optional*
@@ -34,7 +34,7 @@ If you have Two-Step Verification enable, Telegram Web offer asks you for the pa
 
 Enter your password in the provided field and click **Next**.
 
-![Enter your password](https://github.com/Axelbanta/documentation-test/blob/8c36a5fea1409bd589ce8ff0f178de736f30225a/Enter%20the%20password_2024-08-08.png)
+![Enter your password](https://github.com/Axelbanta/documentation-test/blob/main/Enter%20the%20password_2024-08-08.png)
 
 > Enabling Two-Step Verification is recommended for better security of your account.
 
