@@ -32,7 +32,7 @@ Enter the code in the provided field.
 # Enter your password
 *Optional*
 
-If you have Two-Step Verification enable, Telegram Web offer asks you for the password.
+If you have Two-Step Verification enabled, Telegram Web asks you for the password.
 
 Enter your password in the provided field and click **Next**.
 
